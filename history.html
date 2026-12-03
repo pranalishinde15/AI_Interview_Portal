@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview History</title>
+
+    <link rel="stylesheet" href="../css/history.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-circle">
+                AI
+            </div>
+
+            <div class="logo-text">
+                <h2>Virtual Interview</h2>
+                <span>Practice • Improve • Get Hired</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="category.html">
+                <i class="fa-solid fa-layer-group"></i>
+                Categories
+            </a>
+
+            <a href="interview.html">
+                <i class="fa-solid fa-microphone"></i>
+                Interview
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+
+            <a href="history.html" class="active">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                History
+            </a>
+
+        </nav>
+
+
+        <div class="user-icon">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+    </header>
+
+    <main class="history-container">
+
+        <section class="page-heading">
+
+            <div>
+
+                <span class="small-title">
+                    <i class="fa-solid fa-chart-line"></i>
+                    YOUR PROGRESS
+                </span>
+
+                <h1>Interview History</h1>
+
+                <p>
+                    Track your interview performance and see how much
+                    you have improved over time.
+                </p>
+
+            </div>
+
+
+            <button class="new-interview-btn"
+                onclick="startNewInterview()">
+
+                <i class="fa-solid fa-plus"></i>
+
+                New Interview
+
+            </button>
+
+        </section>
+
+        <section class="summary">
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    <i class="fa-solid fa-microphone"></i>
+                </div>
+
+                <div>
+                    <span>Total Interviews</span>
+                    <h2 id="totalInterviews">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div>
+                    <span>Best Score</span>
+                    <h2 id="bestScore">0%</h2>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <div>
+                    <span>Average Score</span>
+                    <h2 id="averageScore">0%</h2>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <span>Practice Time</span>
+                    <h2 id="practiceTime">0m</h2>
+                </div>
+
+            </div>
+
+        </section>
+        <section class="filter-section">
+
+            <div class="filter-title">
+
+                <i class="fa-solid fa-filter"></i>
+
+                <span>Interview History</span>
+
+            </div>
+
+
+            <div class="filters">
+
+                <select id="categoryFilter"
+                    onchange="filterHistory()">
+
+                    <option value="all">
+                        All Categories
+                    </option>
+
+                    <option value="HR">
+                        HR Interview
+                    </option>
+
+                    <option value="Web Technology">
+                        Web Technology
+                    </option>
+
+                    <option value="Java">
+                        Java
+                    </option>
+
+                    <option value="SQL">
+                        SQL
+                    </option>
+
+                </select>
+
+
+                <select id="scoreFilter"
+                    onchange="filterHistory()">
+
+                    <option value="all">
+                        All Scores
+                    </option>
+
+                    <option value="excellent">
+                        80% & Above
+                    </option>
+
+                    <option value="good">
+                        60% - 79%
+                    </option>
+
+                    <option value="improve">
+                        Below 60%
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+        <section class="history-list" id="historyList">
+            <div class="history-card"
+                data-category="Web Technology"
+                data-score="85">
+
+                <div class="history-left">
+
+                    <div class="category-icon web">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <div class="interview-info">
+
+                        <h3>Web Technology Interview</h3>
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            13 October 2026
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                <i class="fa-solid fa-clock"></i>
+                                12 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-list-check"></i>
+                                10 Questions
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score">
+
+                    <div class="score-circle">
+                        <span>85%</span>
+                    </div>
+
+                    <div>
+                        <strong>Excellent</strong>
+                        <small>Great performance</small>
+                    </div>
+
+                </div>
+
+
+                <button class="view-btn"
+                    onclick="viewResult(1)">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    View Result
+
+                </button>
+
+            </div>
+            <div class="history-card"
+                data-category="HR"
+                data-score="78">
+
+                <div class="history-left">
+
+                    <div class="category-icon hr">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <div class="interview-info">
+
+                        <h3>HR Interview</h3>
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            11 October 2026
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                <i class="fa-solid fa-clock"></i>
+                                10 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-list-check"></i>
+                                8 Questions
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score">
+
+                    <div class="score-circle">
+                        <span>78%</span>
+                    </div>
+
+                    <div>
+                        <strong>Good</strong>
+                        <small>Keep improving</small>
+                    </div>
+
+                </div>
+
+
+                <button class="view-btn"
+                    onclick="viewResult(2)">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    View Result
+
+                </button>
+
+            </div>
+
+
+
+            <!-- HISTORY CARD 3 -->
+
+            <div class="history-card"
+                data-category="Java"
+                data-score="65">
+
+                <div class="history-left">
+
+                    <div class="category-icon java">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+
+                    <div class="interview-info">
+
+                        <h3>Java Interview</h3>
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            09 October 2026
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                <i class="fa-solid fa-clock"></i>
+                                15 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-list-check"></i>
+                                12 Questions
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score">
+
+                    <div class="score-circle">
+                        <span>65%</span>
+                    </div>
+
+                    <div>
+                        <strong>Good</strong>
+                        <small>More practice needed</small>
+                    </div>
+
+                </div>
+
+
+                <button class="view-btn"
+                    onclick="viewResult(3)">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    View Result
+
+                </button>
+
+            </div>
+
+
+
+            <!-- HISTORY CARD 4 -->
+
+            <div class="history-card"
+                data-category="SQL"
+                data-score="52">
+
+                <div class="history-left">
+
+                    <div class="category-icon sql">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+
+                    <div class="interview-info">
+
+                        <h3>SQL Interview</h3>
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            07 October 2026
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                <i class="fa-solid fa-clock"></i>
+                                9 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-list-check"></i>
+                                10 Questions
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score">
+
+                    <div class="score-circle">
+                        <span>52%</span>
+                    </div>
+
+                    <div>
+                        <strong>Needs Practice</strong>
+                        <small>Keep practicing</small>
+                    </div>
+
+                </div>
+
+
+                <button class="view-btn"
+                    onclick="viewResult(4)">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    View Result
+
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- EMPTY MESSAGE -->
+
+        <div class="empty-message" id="emptyMessage">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <h3>No Interviews Found</h3>
+
+            <p>
+                Try changing your filter or start a new interview.
+            </p>
+
+        </div>
+
+
+    </main>
+    <script src="../js/history.js"></script>
+
+</body>
+
+</html>

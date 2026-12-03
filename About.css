@@ -1,0 +1,158 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff7fa);
+    color: #333;
+    min-height: 100vh;
+}
+.parent {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 7%;
+    text-align: center;
+}
+.child {
+    margin-bottom: 50px;
+}
+.child > span {
+    display: inline-block;
+    background: #ffe0eb;
+    color: #d63384;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+.child h2 {
+    font-size: 40px;
+    color: #343047;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.child h2 .h2 {
+    color: #d63384;
+}
+.child p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #666;
+    line-height: 1.9;
+}
+.box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    /* margin: 0 auto; */
+    align-items: stretch;
+}
+
+
+.first {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 25px;
+    border: 1px solid #ffd0e0;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.10);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.first:hover {
+    transform: translateY(-10px);
+    border-color: #e75497;
+    box-shadow: 0 15px 35px rgba(214, 51, 132, 0.20);
+}
+
+.first h1:first-child {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.first h1:nth-child(2) {
+    font-size: 23px;
+    color: #c22570;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+.first p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.9;
+}
+@media (max-width: 1000px) {
+    .parent {
+        padding: 50px 5%;
+    }
+
+    .box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .child h2 {
+        font-size: 34px;
+    }
+
+    .first {
+        padding: 30px 22px;
+    }
+}
+@media (max-width: 600px) {
+    .parent {
+        padding: 35px 18px;
+    }
+
+    .child {
+        margin-bottom: 30px;
+    }
+
+    .child > span {
+        font-size: 12px;
+        letter-spacing: 1px;
+        padding: 9px 15px;
+    }
+
+    .child h2 {
+        font-size: 28px;
+    }
+
+    .child p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .child p br,
+    .first p br {
+        display: none;
+    }
+
+    .box {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .first {
+        padding: 30px 22px;
+    }
+
+    .first h1:first-child {
+        font-size: 36px;
+    }
+
+    .first h1:nth-child(2) {
+        font-size: 21px;
+    }
+
+    .first p {
+        font-size: 14px;
+    }
+}

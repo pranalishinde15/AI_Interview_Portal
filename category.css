@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff5f7);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Main parent section */
+.parent {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* Header section */
+.child {
+    margin-bottom: 45px;
+}
+
+/* Small heading */
+.child > span {
+    display: inline-block;
+    color: #d63384;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    background: #ffe0eb;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+/* Main heading */
+.child h2 {
+    font-size: 38px;
+    color: #343047;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+/* Highlighted heading text */
+.child h2 .h2 {
+    color: #d63384;
+}
+
+/* Description */
+.child p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+/* Cards container */
+.box {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual category card */
+.first {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 35px 22px;
+    border-radius: 20px;
+    border: 1px solid #ffd0e0;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 330px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Card hover effect */
+.first:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(214, 51, 132, 0.20);
+    border-color: #d63384;
+}
+
+/* Card headings */
+.first h1 {
+    font-size: 23px;
+    color: #c22570;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+/* Card descriptions */
+.first p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.8;
+    flex-grow: 1;
+}
+
+/* Button link */
+.first a {
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+/* Practice button */
+.first button {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 12px rgba(190, 24, 93, 0.2);
+}
+
+/* Button hover effect */
+.first button:hover {
+    background: linear-gradient(135deg, #be185d, #9d174d);
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(190, 24, 93, 0.3);
+}
+
+/* Keyboard focus accessibility */
+.first button:focus-visible {
+    outline: 3px solid #f9a8d4;
+    outline-offset: 4px;
+}
+
+/* Tablet screens */
+@media (max-width: 1000px) {
+    .box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .child h2 {
+        font-size: 32px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .parent {
+        padding: 40px 20px;
+    }
+
+    .child {
+        margin-bottom: 30px;
+    }
+
+    .child > span {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .child h2 {
+        font-size: 27px;
+    }
+
+    .child p {
+        font-size: 14px;
+    }
+
+    .box {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .first {
+        min-height: 290px;
+        padding: 30px 22px;
+    }
+
+    .first h1 {
+        font-size: 22px;
+    }
+}

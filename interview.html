@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Virtual Interview</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="..//css/interview.css">
+</head>
+<body>
+    <header class="header">
+
+        <div class="logo-area">
+
+            <div class="logo">
+                V
+            </div>
+            
+            <div>
+                <h1><span style="color:rgb(7, 7, 7)">♞</span>Virtual Interview</h1>
+                <p>Practice • Improve • Get Hired</p>
+            </div>
+
+        </div>
+
+
+        <div class="user-area">
+
+            <div class="user-icon">
+                👤
+            </div>
+
+            <div class="user-name">
+                <small>Welcome,</small>
+                <b>Pranali</b>
+            </div>
+
+            <span class="home">
+                🏠 Home
+            </span>
+
+        </div>
+
+    </header>
+    <div class="main">
+        <aside class="sidebar">
+            <div class="menu active">
+                <br><br>
+                <span>▣</span>
+                <a href="interview.html">Interview</a>
+            </div>
+            <div class="menu">
+                <span>▦</span>
+                <a href="category.html">Category</a>
+            </div>
+            <div class="menu">
+                <span>▥</span>
+                <a href="result.html">Result</a>
+            </div>
+            <div class="menu">
+                <span>◉</span>
+                <a href="profile.html">Profile</a>
+            </div>
+            <div class="menu">
+                <span>ⓘ</span>
+                <a href="About.html">About</a>
+            </div>
+            <div class="menu">
+                <span>✉</span>
+                <a href="Contact.html">Contact</a>
+            </div>
+        </aside>
+        <main class="content">
+            <div class="interview">
+                <section class="camera-box">
+                    <div class="video">
+
+                        <video
+                            id="camera"
+                            autoplay
+                            playsinline>
+                        </video>
+
+
+                        <div
+                            class="camera-placeholder"
+                            id="placeholder">
+
+                            <div class="camera-icon">
+                                📹
+                            </div>
+
+                            <strong>
+                                Camera Preview
+                            </strong>
+
+                            <small>
+                                Click "Start Camera" below
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="camera-buttons">
+
+                        <button
+                            class="stop"
+                            id="stopCamera">
+                            🔴 Stop Camera
+                        </button>
+
+                        <button
+                            id="mute">
+                            🎤 Mute
+                        </button>
+
+                        <button
+                            id="startCamera">
+                            📷 Start Camera
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <!-- QUESTION -->
+                <section class="question-box">
+
+                    <div class="question-title">
+
+                        <b>💬 &nbsp; Question</b>
+
+                        <span id="number">
+                            1 / 10
+                        </span>
+
+                    </div>
+                    <h2 id="question">
+                        Tell me about yourself.
+                    </h2>
+
+                    <textarea
+                        id="answer"
+                        placeholder="Type your answer here..." required>
+                    </textarea>
+
+                </section>
+
+            </div>
+
+
+
+            <!-- BOTTOM -->
+           <div class="bottom">
+
+    <button
+        class="previous"
+        id="previous">
+        ← &nbsp; Previous
+    </button>
+
+    <button
+        class="next"
+        id="next">
+        Next Question →
+    </button>
+
+    <button
+        class="btn"
+        id="showResult">
+        Show Result
+    </button>
+
+</div>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="..//js/interview.js"></script>
+
+</body>
+
+</html>

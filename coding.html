@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="..//css/coding.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span>💻</span> Virtual Interview
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="interview.html">Interview</a>
+            <a href="practice.html">Practice</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+
+        <div class="page-title">
+            <h1>Write Your Code Here</h1>
+            <p>Practice coding and check your output instantly.</p>
+        </div>
+
+
+        <div class="coding-container">
+
+            <section class="editor-section">
+
+                <div class="section-header">
+                    <h2>📝 Code Editor</h2>
+
+                    <div class="buttons">
+                        <button onclick="copyCode()">📋 Copy</button>
+                        <button class="run-btn" onclick="runCode()">▶ Run Code</button>
+                    </div>
+                </div>
+
+                <textarea id="codeEditor" spellcheck="false">console.log("Hello, Virtual Interview!");
+
+let name = "Pranali";
+console.log("Welcome " + name);
+
+let a = 10;
+let b = 20;
+
+console.log("Addition =", a + b);</textarea>
+
+            </section>
+            <section class="console-section">
+
+                <div class="console-header">
+                    <h2>🖥 Console</h2>
+
+                    <button onclick="clearConsole()">Clear</button>
+                   <a href="result.html"> <button>display result</button></a>
+                </div>
+
+                <div id="consoleOutput">
+                    <span class="console-message">
+                        Output will appear here...
+                    </span>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="..//js/coding.js"></script>
+
+</body>
+
+</html>
+

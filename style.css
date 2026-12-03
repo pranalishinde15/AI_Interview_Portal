@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8f7ff;
+    color: #22223b;
+    min-height: 100vh;
+}
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #6c4de6;
+    white-space: nowrap;
+    margin-right: auto;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #44445a;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #7653ee;
+}
+
+.parent {
+    min-height: calc(100vh - 85px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 7%;
+}
+.right {
+    flex: 1;
+    max-width: 600px;
+}
+
+.d {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-bottom: 24px;
+    border-radius: 30px;
+    background: #eee8ff;
+    color: #7049df;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.right h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 4.5vw, 62px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #20203a;
+    margin-bottom: 22px;
+}
+
+.span {
+    background: linear-gradient(90deg, #7653ee, #d14db8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.right p {
+    max-width: 540px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #66667c;
+    margin-bottom: 32px;
+}
+.right a {
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 10px 12px 0;
+}
+
+.btn1,
+.btn2 {
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn1 {
+    color: #ffffff;
+    background: linear-gradient(135deg, #7954ef, #6240d8);
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(108, 77, 230, 0.25);
+}
+
+.btn1 span {
+    margin-left: 8px;
+}
+
+.btn1:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(108, 77, 230, 0.35);
+}
+
+.btn2 {
+    color: #7049df;
+    background: #ffffff;
+    border: 2px solid #ded5ff;
+}
+
+.btn2:hover {
+    color: #ffffff;
+    background: #7049df;
+    border-color: #7049df;
+    transform: translateY(-3px);
+}
+
+/* ===== Right Side Image ===== */
+.left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.left img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+}
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 20px 4%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .navbar h1 {
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .parent {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .right h2 {
+        font-size: 42px;
+    }
+
+    .right p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        gap: 15px 20px;
+        padding: 20px 15px;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+        margin-bottom: 5px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .parent {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+        gap: 35px;
+    }
+
+    .right {
+        max-width: 100%;
+    }
+
+    .d {
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+    .right h2 {
+        font-size: clamp(34px, 8vw, 45px);
+    }
+
+    .right p {
+        font-size: 15px;
+        line-height: 1.8;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .right a {
+        margin: 0 5px 12px;
+    }
+
+    .btn1,
+    .btn2 {
+        padding: 13px 18px;
+        font-size: 14px;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .left img {
+        max-width: 450px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar h1 {
+        font-size: 21px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .right h2 {
+        font-size: 32px;
+    }
+
+    .btn1,
+    .btn2 {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+}
